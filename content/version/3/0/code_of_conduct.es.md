@@ -6,7 +6,7 @@ reportingPlaceholder = "[NOTA: describa de qué manera se puede reportar aquí.]
 enforcementPlaceholder = "[NOTA: Las medidas y reparaciones descritas a continuación son sugerencias basadas en buenas prácticas para seguir nuestros códigos de conducta. Si tu comunidad tiene su propio proceso establecido, edita esta sección para describir tus propias políticas.]"
 +++
 
-# Código de Conducta para Contribuyentes, versión 3.0
+# Código de Conducta para Colaboradores, versión 3.0
 
 ## Nuestro compromiso
 
